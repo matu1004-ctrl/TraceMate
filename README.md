@@ -4,7 +4,7 @@ Maya 向けアニメーション学習ヘルパー（Windows）。
 
 ソースコードは非公開です。配布物はコンパイル済みの `.pyc` とインストーラのみです。
 
-![作業画面の例](docs/images/03_overview_dual.jpg)
+![Step UI 全体](docs/images/03_overview_steps.png)
 
 ## マニュアル
 
