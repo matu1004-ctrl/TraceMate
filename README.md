@@ -1,12 +1,35 @@
-# Trace Mate
+# TraceMate[AniMusica-Ⅱ]
 
-Maya 向けアニメーション学習ヘルパー（Windows）。
+Maya 向けアニメーション学習ヘルパー（Windows）。  
+製品名: **TraceMate[AniMusica-Ⅱ]**（旧称 Trace Mate）
 
 ソースコードは非公開です。配布物はコンパイル済みの `.pyc` とインストーラのみです。
 
 ![Step UI 全体](docs/images/03_overview_steps.png)
 
-## 新規機能_v0.1.1
+## 新規機能_v0.1.2
+
+**更新日:** 2026-12-08
+
+### 新機能・変更
+
+- **製品名を TraceMate[AniMusica-Ⅱ] に変更**（UI 表示名・ドキュメントを統一）
+- 配布パッケージ更新（Install `012`／Maya 2025・2026・2027）
+
+### 修正・改善
+
+- 本体ビルドの更新（v0.1.1 以降の修正を含む最新 `.pyc`）
+
+### マニュアルの追記
+
+- [使い方マニュアル](docs/manual.md) の製品名表記を **TraceMate[AniMusica-Ⅱ]** に更新
+- Release・ダウンロード案内を v0.1.2 に合わせて更新
+
+Release: [v0.1.2](https://github.com/matu1004-ctrl/TraceMate/releases/tag/v0.1.2)
+
+---
+
+## 前回: 新規機能_v0.1.1
 
 **更新日:** 2026-12-06
 
@@ -26,18 +49,13 @@ Maya 向けアニメーション学習ヘルパー（Windows）。
 
 ### マニュアルの追記
 
-- [使い方マニュアル](docs/manual.md) に上記を反映
-  - **4.0 シーン設定**
-  - **4.1 セットアップ**（Cam A / B / Conte Cam、コンテ撮ビデオ手順の詳細）
-  - **4.4 ダイナミックペアレント**（ツイン）
-  - ダッシュボードの **CAM** 説明と全体画像の更新
-  - 用語を「絵コンテ」「コンテ撮ビデオ」に統一
+- [使い方マニュアル](docs/manual.md) に上記を反映（4.0 シーン設定、4.1 セットアップ／コンテ撮ビデオ、4.4 ツイン、CAM 説明など）
 
 Release: [v0.1.1](https://github.com/matu1004-ctrl/TraceMate/releases/tag/v0.1.1)
 
 ## マニュアル
 
-👉 **[使い方マニュアル（第1稿）](docs/manual.md)**
+👉 **[使い方マニュアル](docs/manual.md)**
 
 ## ダウンロード（必須）
 

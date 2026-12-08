@@ -1,7 +1,8 @@
-# Trace Mate マニュアル（第1稿）
+# TraceMate[AniMusica-Ⅱ] マニュアル
 
 Windows / Autodesk Maya 2025・2026・2027 向け。  
-この文書は学習用ヘルパーとしての使い方を説明します。Optional 機能は概要のみです。
+この文書は学習用ヘルパーとしての使い方を説明します。Optional 機能は概要のみです。  
+製品名: **TraceMate[AniMusica-Ⅱ]**（旧称 Trace Mate）／最新配布: [v0.1.2](https://github.com/matu1004-ctrl/TraceMate/releases/tag/v0.1.2)
 
 ---
 
@@ -9,7 +10,7 @@ Windows / Autodesk Maya 2025・2026・2027 向け。
 
 ### このツールは何か
 
-Trace Mate は、**学習補助用のヘルパー**です。学生の練習用を想定していますが、再学習にも使えます。
+**TraceMate[AniMusica-Ⅱ]** は、学習補助用のヘルパーです。学生の練習用を想定していますが、再学習にも使えます。
 
 ### 「トレース」について（誤解の防止）
 
