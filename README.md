@@ -7,7 +7,34 @@ Maya 向けアニメーション学習ヘルパー（Windows）。
 
 ![Step UI 全体](docs/images/03_overview_steps.png)
 
-## 新規機能_v0.1.2
+## 解説ビデオ
+
+- **[コンテ撮ビデオの作成](https://youtu.be/apx12oGeUKw)**（YouTube）
+
+## 新規機能_v0.1.3
+
+**更新日:** 2026-12-11
+
+### 新機能・変更
+
+- **シーン設定の強化** … 0) シーン設定まわりの使い勝手を向上
+- **コンテ撮作成の強化** … カット尺の指定を容易化（取り込み後の尺調整を含む）
+- 配布パッケージ更新（Install `013`／Maya 2025・2026・2027）
+
+### 修正・改善
+
+- **カメラ機能の安定化**
+
+### マニュアルの追記
+
+- [使い方マニュアル](docs/manual.md) に v0.1.3 の内容を反映
+- 解説ビデオ **[コンテ撮ビデオの作成](https://youtu.be/apx12oGeUKw)** へのリンクを追加（README・マニュアル）
+
+Release: [v0.1.3](https://github.com/matu1004-ctrl/TraceMate/releases/tag/v0.1.3)
+
+---
+
+## 前回: 新規機能_v0.1.2
 
 **更新日:** 2026-12-08
 
@@ -29,7 +56,6 @@ Maya 向けアニメーション学習ヘルパー（Windows）。
 
 - [使い方マニュアル](docs/manual.md) の製品名表記を **TraceMate[AniMusica-Ⅱ]** に更新
 - タイミング設計に **タグ選択（Shift / Alt）** の説明と画像を追加
-- Release・ダウンロード案内を v0.1.2 に合わせて更新
 
 Release: [v0.1.2](https://github.com/matu1004-ctrl/TraceMate/releases/tag/v0.1.2)
 
