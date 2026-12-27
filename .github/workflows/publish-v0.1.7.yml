@@ -1,0 +1,35 @@
+name: Publish v0.1.7 release
+on:
+  push:
+    branches: [tmp-release-v0.1.7]
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1.7
+          name: v0.1.7
+          target_commitish: main
+          make_latest: true
+          body: |
+            ## TraceMate[AniMusica-Ⅱ] v0.1.7
+
+            ### 修正・改善
+            - **v0.1.6 の不具合修正**（Install `016b`）
+            - 配布パッケージ更新（Maya 2025・2026・2027）
+
+            ### ダウンロード
+            自分の Maya 年号の zip を選んでください（違う年では動きません）。
+            この Release が最新です。
+
+            マニュアル: https://github.com/matu1004-ctrl/TraceMate/blob/main/docs/manual.md
+          files: |
+            TraceMate_Maya2025_Windows.zip
+            TraceMate_Maya2026_Windows.zip
+            TraceMate_Maya2027_Windows.zip
+          fail_on_unmatched_files: true
